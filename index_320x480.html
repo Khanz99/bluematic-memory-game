@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+<title>BlueMatic Memory Game 320x480</title>
+<meta name="ad.size" content="width=320,height=480">
+<link rel="preload" href="css/styles.css" as="style">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  html, body, #ad { width: 320px; height: 480px; }
+</style>
+</head>
+<body>
+  <div id="ad" data-size="320x480" data-clickthrough="" role="application" aria-label="Memory Game Ad">
+    <div class="preloader" aria-hidden="true">
+      <div class="spinner" role="status" aria-label="Loading"></div>
+    </div>
+
+    <header class="header">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <div class="title">Memory Match</div>
+      </div>
+      <div class="meta">
+        <div class="timer">Time: <span class="value">00:00</span></div>
+        <span class="dot"></span>
+        <div class="attempts">Tries: <span class="value">0</span></div>
+      </div>
+    </header>
+
+    <div class="board-wrap">
+      <div class="board" aria-live="polite"></div>
+      <div class="feedback" aria-live="polite">Ready</div>
+    </div>
+
+    <div class="cta-bar footer">
+      <button class="btn btn-replay" aria-label="Replay">Replay</button>
+      <button class="btn btn-cta" aria-label="Learn more">Call to action</button>
+    </div>
+
+    <div class="overlay" role="dialog" aria-modal="true">
+      <div class="dialog">
+        <h3>Nice! You did it 🎉</h3>
+        <div class="stats">
+          <div>Time: <span class="time">00:00</span></div>
+          <div>Tries: <span class="tries">0</span></div>
+        </div>
+        <p>Flip again to improve your score.</p>
+        <div style="display:flex; gap:8px; justify-content:center; margin-top:8px;">
+          <button class="btn btn-replay">Play again</button>
+          <button class="btn btn-cta">Call to action</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>window.clickTag = "https://personal-portfolio-site-blush.vercel.app/";</script>
+  <script src="js/game.js"></script>
+
+</body>
+</html>
