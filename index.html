@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueMatic Memory Game — Demo</title>
+<style>
+  body{font:14px/1.4 system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:24px;background:#0f172a;color:#e5e7eb}
+  h1{margin:0 0 12px;font-size:20px}
+  p{margin:0 0 16px;color:#94a3b8}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+  .card{background:#0b1220;border:1px solid #1f2937;border-radius:12px;padding:12px}
+  .frame{display:flex;justify-content:center;align-items:center;background:#0f172a;border-radius:10px;min-height:260px}
+  iframe{border:0;border-radius:10px;background:#0f172a}
+  a.btn{display:inline-block;margin-top:10px;padding:8px 12px;border-radius:999px;background:#22d3ee;color:#0b122a;text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+  <h1>BlueMatic Memory Game — HTML5 Ad Demo</h1>
+  <p>Open any size below. CTA uses <code>clickTag</code> and opens in a new tab.</p>
+
+  <div class="grid">
+    <div class="card">
+      <strong>300×250</strong>
+      <div class="frame"><iframe src="index_300x250.html" width="300" height="250" title="300x250"></iframe></div>
+      <a class="btn" href="index_300x250.html" target="_blank">Open 300×250</a>
+    </div>
+    <div class="card">
+      <strong>300×600</strong>
+      <div class="frame"><iframe src="index_300x600.html" width="300" height="600" title="300x600"></iframe></div>
+      <a class="btn" href="index_300x600.html" target="_blank">Open 300×600</a>
+    </div>
+    <div class="card">
+      <strong>320×480</strong>
+      <div class="frame"><iframe src="index_320x480.html" width="320" height="480" title="320x480"></iframe></div>
+      <a class="btn" href="index_320x480.html" target="_blank">Open 320×480</a>
+    </div>
+  </div>
+</body>
+</html>
